@@ -52,7 +52,9 @@ It has the same circuits, values and reference designators as the input section 
 
 ## Making one
 
-The `fab/` folder has everything to order the board:
+**Easiest:** order bare boards straight from the [PCBWay shared project page](https://www.pcbway.com/project/shareproject/TaktFlow_I_O_Breakout_isolated_24_V_inputs_current_clamps_and_RS485_for_ESP32_a6503f68.html) (gerbers already uploaded).
+
+Or use the `fab/` folder, which has everything to order the board anywhere:
 
 - `taktflow-io-breakout-gerbers.zip`: upload this as the PCB. 2 layers, 1.6 mm, any colour.
 - `taktflow-io-breakout-bom.csv` and `taktflow-io-breakout-cpl.csv`: for factory assembly (JLCPCB format, LCSC part numbers).
